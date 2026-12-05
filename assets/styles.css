@@ -881,4 +881,23 @@ h3 {
 .film-panel .button-link {
   max-width: 100%;
   margin: 0;
+/* Arithmomagikon launch, using the existing SSE palette and panel. */
+.book-feature {
+  border-inline-start: 3px solid var(--gold);
+  background: radial-gradient(ellipse at top right, #225052, transparent 65%),
+    linear-gradient(135deg, #123d44, #071c23);
+}
+.book-feature h2 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  overflow-wrap: anywhere;
+}
+.book-subtitle,
+.book-price {
+  color: var(--gold);
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+.book-price-note {
+  color: var(--muted);
+  font-size: .9rem;
 }
