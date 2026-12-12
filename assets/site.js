@@ -3,6 +3,15 @@
 
   const translations = {
   "en": {
+    "nav_games": "Games",
+    "games_intro": "Historical strategy games from Singer Shamrock Enterprises.",
+    "hanukkah_status": "Free full version · Windows",
+    "hanukkah_description": "A turn-based strategy game on a hex grid. Follow the Maccabees’ campaign to retake Jerusalem and rededicate the Temple.",
+    "hanukkah_released": "Available since December 11, 2026",
+    "hanukkah_download": "Get the free game at miss-s.games",
+    "hanukkah_playlist": "Watch the Let’s Play on YouTube",
+    "games_future_title": "Future releases",
+    "games_future_text": "More games from MISS S GAMES will be featured here.",
     "monomikon_website": "Visit the Arithmonomikon website",
     "monomikon_description": "The companion project explores the lore and number theory behind Arithmomagikon. Its website is online. A book edition is planned but has not yet been produced.",
     "monomikon_status": "Book edition planned · Not yet published",
@@ -119,6 +128,15 @@
     "calendar_privacy_text": "Calendar calculations run in your browser. Dates entered into the calendar are not sent to Singer Shamrock. The calendar remembers its language preference separately. GitHub receives the technical requests needed to load the calendar and the calculation script used on this home page."
   },
   "fr": {
+    "nav_games": "Jeux",
+    "games_intro": "Les jeux de stratégie historique de Singer Shamrock Enterprises.",
+    "hanukkah_status": "Version complète gratuite · Windows",
+    "hanukkah_description": "Un jeu de stratégie au tour par tour sur une grille hexagonale. Suivez la campagne des Maccabées pour reprendre Jérusalem et consacrer à nouveau le Temple.",
+    "hanukkah_released": "Offert depuis le 11 décembre 2026",
+    "hanukkah_download": "Télécharger le jeu sur miss-s.games",
+    "hanukkah_playlist": "Voir le Let’s Play sur YouTube",
+    "games_future_title": "Prochaines parutions",
+    "games_future_text": "Les prochains jeux de MISS S GAMES seront présentés ici.",
     "monomikon_website": "Visiter le site d’Arithmonomikon",
     "monomikon_description": "Ce projet explore l’univers et la théorie des nombres qui sous-tendent Arithmomagikon. Son site est en ligne. Une édition imprimée est prévue, mais elle n’a pas encore été réalisée.",
     "monomikon_status": "Édition imprimée prévue · Non publiée",
@@ -235,6 +253,15 @@
     "calendar_privacy_text": "Les calculs du calendrier s’effectuent dans votre navigateur. Les dates saisies ne sont pas envoyées à Singer Shamrock. Le calendrier mémorise sa préférence linguistique séparément. GitHub reçoit les requêtes techniques nécessaires au chargement du calendrier et du script de calcul utilisé sur cette page d’accueil."
   },
   "de": {
+    "nav_games": "Spiele",
+    "games_intro": "Historische Strategiespiele von Singer Shamrock Enterprises.",
+    "hanukkah_status": "Kostenlose Vollversion · Windows",
+    "hanukkah_description": "Ein rundenbasiertes Strategiespiel auf Hexfeldern. Begleite die Makkabäer bei der Rückeroberung Jerusalems und der Wiedereinweihung des Tempels.",
+    "hanukkah_released": "Verfügbar seit dem 11. Dezember 2026",
+    "hanukkah_download": "Kostenloser Download auf miss-s.games",
+    "hanukkah_playlist": "Let’s Play auf YouTube ansehen",
+    "games_future_title": "Künftige Spiele",
+    "games_future_text": "Hier stellen wir weitere Spiele von MISS S GAMES vor.",
     "monomikon_website": "Zur Arithmonomikon-Website",
     "monomikon_description": "Das Begleitprojekt vertieft die Vorgeschichte und die Zahlenlehre hinter dem Arithmomagikon. Die Website ist online. Eine Buchausgabe ist geplant, aber noch nicht umgesetzt.",
     "monomikon_status": "Buchausgabe geplant · Noch nicht erschienen",
